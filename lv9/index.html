@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LV9 - Regularni izrazi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>LV9 - Regularni izrazi</h1>
+
+        <section class="card">
+            <h2>Zadatak 1 - RegEx</h2>
+
+            <div class="regex-item">
+                <h3>1. Broj, donja crta i najmanje dva znaka</h3>
+                <code>^\d+_.{2,}$</code>
+                <p>Provjerava brojčanu vrijednost, znak donje crte i najmanje dva znaka nakon nje.</p>
+            </div>
+
+            <div class="regex-item">
+                <h3>2. Datum u formatu dd-mm-yyyy</h3>
+                <code>^\d{2}-\d{2}-\d{4}$</code>
+                <p>Provjerava zapis datuma u formatu dan-mjesec-godina.</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Zadatak 2 - Maskiranje oznaka</h2>
+
+            <label for="biljeske">Unesite tekstualne bilješke:</label>
+            <textarea id="biljeske" rows="6">Oznake su [ABC-1234], [XYZ-9876] i [DEF-4567]. Pogrešna oznaka je [AB-1234].</textarea>
+
+            <label for="nacin">Način maskiranja:</label>
+            <select id="nacin">
+                <option value="sve">Maskiraj sve cifre</option>
+                <option value="dvije">Maskiraj samo prve dvije cifre</option>
+            </select>
+
+            <button id="maskiraj">Maskiraj oznake</button>
+
+            <h3>Rezultat:</h3>
+            <div id="rezultat">Ovdje će se prikazati rezultat.</div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
