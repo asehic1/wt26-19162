@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LV8 - Web tehnologije</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>LV8 - Web tehnologije</h1>
+
+        <nav>
+            <button onclick="ucitajStranicu('stranica1.html')">Stranica 1</button>
+            <button onclick="ucitajStranicu('stranica2.html')">Stranica 2</button>
+            <button onclick="ucitajStranicu('stranica3.html')">Stranica 3</button>
+        </nav>
+
+        <div id="sadrzaj">
+            <p>Odaberite jednu od stranica iz menija.</p>
+        </div>
+
+        <hr>
+
+        <h2>Učitavanje resursa</h2>
+
+        <div class="resursi">
+            <div class="resurs">
+                <h3>Resurs 1</h3>
+                <div id="resurs1">Podaci još nisu učitani.</div>
+                <p id="status1"></p>
+            </div>
+
+            <div class="resurs">
+                <h3>Resurs 2</h3>
+                <div id="resurs2">Podaci još nisu učitani.</div>
+                <p id="status2"></p>
+            </div>
+        </div>
+
+        <button id="osvjezi" onclick="ucitajResurse()">
+            Osvježi resurse
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
